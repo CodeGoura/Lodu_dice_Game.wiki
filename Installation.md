@@ -1,0 +1,1 @@
+To play the Lodu Dice Game on your computer, follow the installation instructions outlined in the Installation Guide. The guide provides step-by-step instructions for setting up the necessary dependencies and running the game.
