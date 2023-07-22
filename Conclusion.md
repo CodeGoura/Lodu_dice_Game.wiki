@@ -1,0 +1,3 @@
+Thank you for visiting the Lodu Dice Game Wiki! We hope that you find the information here helpful in understanding the game, its rules, and how to contribute. Feel free to explore the various documents and resources provided to enhance your Lodu Dice Game experience.
+
+If you have any questions or need further assistance, please reach out to our development team. Let's roll the dice and have a great time playing the Lodu Dice Game!
