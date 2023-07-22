@@ -1,0 +1,2 @@
+##** Welcome to the Lodu Dice Game Wiki! **
+### This wiki page provides information and documentation for the Lodu Dice Game project. Here, you will find details about the game, its rules, implementation, and how to contribute to its development.![Non GUI](Photo by Lewis Kang'ethe Ngugi from Pexels: https://www.pexels.com/photo/turned-on-flat-screen-monitor-289927/)
