@@ -1,0 +1,1 @@
+The Lodu Dice Game project is released under the MIT License. Please review the license file for information regarding distribution, modifications, and other terms and conditions.
