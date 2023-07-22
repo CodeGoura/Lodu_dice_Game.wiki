@@ -1,0 +1,1 @@
+We welcome and encourage contributions to the Lodu Dice Game project. If you would like to contribute code, report bugs, suggest new features, or offer improvements, please refer to the Contributing Guidelines for detailed instructions.
