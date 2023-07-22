@@ -1,4 +1,4 @@
-# Lodu Dice Game - Wiki Sidebar
+# Lodu Dice Game:::::::::::::::::Sidebar
 
 **Navigation**
 - [Home](Home.md)
