@@ -17,4 +17,4 @@
 **Follow us on Social Media**
 - [Facebook](https://facebook.com/codegoura)
 - [Instagram](https://instagram.com/codegoura)
-- [YouTube](https://youtube.com/codegoura)
+- [YouTube](https://www.youtube.com/@CODEGOURA)
